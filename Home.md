@@ -13,7 +13,9 @@ This application is used for the analysis of accidents in india.
 ### How to start
 
 1. clone this repository 
+
   run the following command 
+
       $ git clone https://github.com/rghvndr99/accidental-analysis.git
 
 1. Navigate to 'accidental-analysis'
