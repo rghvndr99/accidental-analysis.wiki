@@ -1,5 +1,4 @@
 **# Welcome to the accidental-analysis wiki!**  
-I am describing briefly about the code structure.For setting and starting this project, please click [here](https://github.com/rghvndr99/accidental-analysis/blob/master/README.md).
 
 1. **setting gulp file**   
     Gulp is a javascript task runner that lets you automate tasks such as Bundling and minifying libraries and stylesheets.  
@@ -22,6 +21,22 @@ Please see the attached screenshot for gulp.js setting
 ![](https://github.com/rghvndr99/accidental-analysis/blob/master/public/wiki-image/nodejs%20start%20app.PNG)
   
 4. **setting html/UI**
+*     Generating checkboxes:
+      script:
+      html:
+*    Checkbox check/uncheck event:
+*    Reading Data from server:
+      controller code:
+      Factory code:
+      Nodejs code:
+*   Range slider:
+    script:
+   html:
+*  Generate Map:
+*  Mapping state boundary:
+*  Generating Chart:
+
+  
 
   
 
