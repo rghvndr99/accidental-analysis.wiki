@@ -17,8 +17,11 @@ Please see the attached screenshot for gulp.js setting
   For its structure, see the attached screenshot: 
  ![](https://github.com/rghvndr99/accidental-analysis/blob/master/public/wiki-image/package.PNG)
  
-1. **setting server**
-1. **setting html/UI**
+3. **setting server**
+  I am using nodejs and express as server.   
+![](https://github.com/rghvndr99/accidental-analysis/blob/master/public/wiki-image/nodejs%20start%20app.PNG)
+  
+4. **setting html/UI**
 
   
 
